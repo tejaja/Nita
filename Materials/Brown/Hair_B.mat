@@ -495,8 +495,8 @@ Material:
     - _RimApplyTransparency: 1
     - _RimBackfaceMask: 1
     - _RimBlendMode: 1
-    - _RimBlur: 1
-    - _RimBorder: 0
+    - _RimBlur: 0.8
+    - _RimBorder: 0.6
     - _RimDirRange: 0
     - _RimDirStrength: 0
     - _RimEnableLighting: 1
@@ -678,7 +678,7 @@ Material:
     - _RimShadeColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
     - _Shadow2ndColor: {r: 1, g: 0.7, b: 0.75, a: 0}
     - _Shadow3rdColor: {r: 0, g: 0, b: 0, a: 0}
-    - _ShadowAOShift: {r: 3.3333333, g: -1.6666666, b: 999.9998, a: 9.999998}
+    - _ShadowAOShift: {r: 2.6881719, g: -0.98655915, b: 999.9998, a: 9.999998}
     - _ShadowAOShift2: {r: 999.9998, g: 9.999998, b: 0, a: 0}
     - _ShadowBorderColor: {r: 1, g: 0, b: 0, a: 1}
     - _ShadowColor: {r: 0.6226415, g: 0.35537556, b: 0.35834524, a: 1}

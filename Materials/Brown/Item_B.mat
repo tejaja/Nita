@@ -495,8 +495,8 @@ Material:
     - _RimApplyTransparency: 1
     - _RimBackfaceMask: 1
     - _RimBlendMode: 1
-    - _RimBlur: 1
-    - _RimBorder: 0
+    - _RimBlur: 0.8
+    - _RimBorder: 0.6
     - _RimDirRange: 0
     - _RimDirStrength: 0
     - _RimEnableLighting: 1
